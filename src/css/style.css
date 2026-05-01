@@ -19,7 +19,7 @@ body {
 
 .center {
   width: 1200px;
-  margin: 20 auto;
+  margin: 0 auto;
 }
 
 .header {
@@ -35,7 +35,7 @@ body {
   margin-left: 20px;
 }
 
-/** HERO AREA **/
+/****** HERO AREA ******/
 .hero-area {
   /* nota: criar slider de fotos*/
   width: 100%;
@@ -125,6 +125,26 @@ body {
   height: 150px;
   opacity: 1;
 }
+
+/****** SOBRE ******/
+
+.sobre{
+  padding: 50px 0;
+  background-color: #dddddd;
+  text-align: center;
+}
+
+.sobre h2{
+  font-weight: normal;
+}
+
+.sobre p{
+  width: 698px;
+  margin: 15px 0;
+  display: inline-block;
+  text-align: justify;
+}
+
 
 /** FORM **/
 /* .container-banner > .center {
