@@ -53,6 +53,7 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  border: 1px solid red;
 }
 
 .headline {
@@ -61,11 +62,11 @@ body {
   width: 800px;
   height: 320px;
   color: white;
-  /* border: 1px solid red; */
+  border: 1px solid red;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  align-items:start;
+  align-items:center;
 }
 
 .headline h1{
